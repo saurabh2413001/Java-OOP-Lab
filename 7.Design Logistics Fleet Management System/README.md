@@ -201,41 +201,11 @@ The system demonstrates how abstraction and runtime polymorphism can be used to 
 ## 📂 Repository Structure
 
 ```text
-Java-OOP-Lab
-│
-├── 1.Bank Account Management System
-│   ├── BankAccount.java
-│   ├── BankAccountDemo.java
-│   └── README.md
-│
-├── 2.Employee Salary Management System
-│   ├── Codechef.java
-│   └── README.md
-│
-├── 3.Payment Processing System
-│   ├── Payment.java
-│   ├── CreditCardPayment.java
-│   ├── UpiPayment.java
-│   ├── Main.java
-│   └── README.md
-│
-├── 4.Food Delivery Order Processor
-│   ├── Codechef.java
-│   └── README.md
-│
-├── 5.Discount Calculation System
-│   ├── Codechef.java
-│   └── README.md
-│
-├── 6.Document Export System
-│   ├── Codechef.java
-│   └── README.md
-│
-├── 7.Design Logistics Fleet Management System
-│   ├── Codechef.java
-│   └── README.md
-│
-└── README.md
+
+ 7.Design Logistics Fleet Management System
+    ├── Codechef.java
+    └── README.md
+
 ```
 ---
 
