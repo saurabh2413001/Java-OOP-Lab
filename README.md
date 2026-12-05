@@ -230,6 +230,83 @@ A complete online shopping workflow application that coordinates payment process
 
 ---
 
+### 9. Multi-Channel Alert System
+
+A Java-based alert management system that delivers notifications through multiple communication channels while maintaining a complete delivery history.
+
+The project demonstrates the practical implementation of Object-Oriented Programming concepts such as Interfaces, Abstraction, Encapsulation, Polymorphism, and Dependency Injection.
+
+**Features**
+
+- Send Alerts Through Multiple Communication Channels
+- Email Notifications
+- SMS Notifications
+- Push Notifications
+- Common Notification Interface
+- Notification History Management
+- Encapsulation of Alert Records
+- Runtime Polymorphism
+- Dependency Injection
+- Extensible Notification Architecture
+
+**Project Structure**
+
+```text
+NotificationSender (Interface)
+│
+├── EmailNotification
+├── SMSNotification
+└── PushNotification
+│
+├── NotificationService
+└── NotificationHistory
+```
+
+**Example Outputs**
+
+```text
+EMAIL sent to codechef@gmail.com: Order Placed
+
+SMS sent to 9876543210: OTP Generated
+
+PUSH sent to DEVICE_101: Payment Successful
+```
+
+**Notification History**
+
+```text
+=== Notification History ===
+
+EMAIL -> codechef@gmail.com
+SMS -> 9876543210
+PUSH -> DEVICE_101
+```
+
+**Concepts Covered**
+
+- Interfaces
+- Abstraction
+- Encapsulation
+- Runtime Polymorphism
+- Method Overriding
+- Dependency Injection
+- Service-Oriented Design
+- Loose Coupling
+- Collections Framework (ArrayList)
+- SOLID Principles
+- Clean Architecture
+
+**Future Enhancements**
+
+- WhatsApp Notifications
+- Telegram Notifications
+- Slack Notifications
+- Alert Priority Levels
+- Scheduled Notifications
+- Database Integration
+- User Authentication
+
+---
 ## 📂 Repository Structure
 
 ```text
@@ -271,6 +348,10 @@ Java-OOP-Lab
 │   ├── Codechef.java
 │   └── README.md
 │
+├── 9.Multi-Channel Alert System
+│   ├── Codechef.java
+│   └── README.md
+│
 └── README.md
 ```
 
@@ -305,6 +386,10 @@ This repository covers a wide range of Java and Software Engineering concepts:
 - Interface Segregation Principle (ISP)
 - Clean Architecture
 - Clean Code Practices
+- Notification System Design
+- Service-Oriented Architecture
+- Message Delivery Workflow Design
+- Multi-Channel Communication Systems
 
 ---
 
@@ -353,4 +438,6 @@ Each project focuses on a different aspect of software development while reinfor
 
 This repository serves as a structured collection of Java projects designed to strengthen object-oriented programming fundamentals and software design skills.
 
-The goal is not only to learn Java syntax but also to apply industry-standard design principles such as SOLID, dependency injection, abstraction, polymorphism, and clean architecture while building practical, real-world systems.
+The goal is not only to learn Java syntax but also to apply industry-standard design principles such as SOLID, dependency injection, abstraction, polymorphism, interface-based design, and clean architecture while building practical, real-world systems.
+
+The projects are intentionally designed to simulate real business scenarios, helping bridge the gap between academic learning and professional software development. By working through these implementations, developers can gain valuable experience in writing maintainable, scalable, and reusable Java applications.
