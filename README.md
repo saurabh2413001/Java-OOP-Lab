@@ -122,7 +122,7 @@ A complete food ordering and billing system that validates customer orders, calc
 
 ### 5. Discount Calculation System
 
-A pricing and discount management application that validates inputs, applies discount rules, and calculates final payable amounts.
+A pricing and discount management application that validates inputs, applies discount rules, and calculates final payable amounts. 
 
 **Features**
 
