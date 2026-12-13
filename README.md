@@ -6,7 +6,7 @@ This repository contains hands-on implementations of real-world systems that str
 
 ---
 
-## 📚 Projects
+## 📚 Projects 
 
 ### 1. Bank Account Management System
 
